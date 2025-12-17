@@ -1,0 +1,86 @@
+/* ================= style.css ================= */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+
+body {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+
+.game-container {
+background: #fff;
+padding: 30px;
+border-radius: 16px;
+text-align: center;
+width: 320px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+
+.game-container h1 {
+margin-bottom: 10px;
+}
+
+
+#status {
+margin-bottom: 20px;
+font-size: 16px;
+font-weight: bold;
+}
+
+
+.board {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 8px;
+margin-bottom: 20px;
+}
+
+
+.cell {
+width: 90px;
+height: 90px;
+background: #f4f4f4;
+font-size: 36px;
+font-weight: bold;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+
+.cell:hover {
+background: #e0e0e0;
+}
+
+
+.cell.X { color: #0077ff; }
+.cell.O { color: #dc3545; }
+
+
+button {
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+background: #0077ff;
+color: #fff;
+cursor: pointer;
+font-size: 14px;
+}
+
+
+button:hover {
+background: #005fcc;
+}
